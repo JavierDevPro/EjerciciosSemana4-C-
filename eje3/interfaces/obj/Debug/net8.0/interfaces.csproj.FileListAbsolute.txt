@@ -1,0 +1,14 @@
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS4/eje3/interfaces/bin/Debug/net8.0/interfaces
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS4/eje3/interfaces/bin/Debug/net8.0/interfaces.deps.json
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS4/eje3/interfaces/bin/Debug/net8.0/interfaces.runtimeconfig.json
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS4/eje3/interfaces/bin/Debug/net8.0/interfaces.dll
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS4/eje3/interfaces/bin/Debug/net8.0/interfaces.pdb
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS4/eje3/interfaces/obj/Debug/net8.0/interfaces.GeneratedMSBuildEditorConfig.editorconfig
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS4/eje3/interfaces/obj/Debug/net8.0/interfaces.AssemblyInfoInputs.cache
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS4/eje3/interfaces/obj/Debug/net8.0/interfaces.AssemblyInfo.cs
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS4/eje3/interfaces/obj/Debug/net8.0/interfaces.csproj.CoreCompileInputs.cache
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS4/eje3/interfaces/obj/Debug/net8.0/interfaces.dll
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS4/eje3/interfaces/obj/Debug/net8.0/refint/interfaces.dll
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS4/eje3/interfaces/obj/Debug/net8.0/interfaces.pdb
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS4/eje3/interfaces/obj/Debug/net8.0/interfaces.genruntimeconfig.cache
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS4/eje3/interfaces/obj/Debug/net8.0/ref/interfaces.dll

@@ -1,0 +1,11 @@
+@model IEnumerable<firstMvc.Models.Producto>
+
+<h1>Waaaaaa</h1>
+
+@foreach (var item in Model)
+{
+    <h2>@item.Nombre</h2>
+    <h2>@item.Precio</h2>
+    <h2>@item.Descripcion</h2>
+    <h2>@item.ID</h2>
+}

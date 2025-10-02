@@ -1,0 +1,14 @@
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS4/eje2/fullPOO/bin/Debug/net8.0/fullPOO
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS4/eje2/fullPOO/bin/Debug/net8.0/fullPOO.deps.json
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS4/eje2/fullPOO/bin/Debug/net8.0/fullPOO.runtimeconfig.json
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS4/eje2/fullPOO/bin/Debug/net8.0/fullPOO.dll
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS4/eje2/fullPOO/bin/Debug/net8.0/fullPOO.pdb
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS4/eje2/fullPOO/obj/Debug/net8.0/fullPOO.GeneratedMSBuildEditorConfig.editorconfig
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS4/eje2/fullPOO/obj/Debug/net8.0/fullPOO.AssemblyInfoInputs.cache
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS4/eje2/fullPOO/obj/Debug/net8.0/fullPOO.AssemblyInfo.cs
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS4/eje2/fullPOO/obj/Debug/net8.0/fullPOO.csproj.CoreCompileInputs.cache
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS4/eje2/fullPOO/obj/Debug/net8.0/fullPOO.dll
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS4/eje2/fullPOO/obj/Debug/net8.0/refint/fullPOO.dll
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS4/eje2/fullPOO/obj/Debug/net8.0/fullPOO.pdb
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS4/eje2/fullPOO/obj/Debug/net8.0/fullPOO.genruntimeconfig.cache
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS4/eje2/fullPOO/obj/Debug/net8.0/ref/fullPOO.dll

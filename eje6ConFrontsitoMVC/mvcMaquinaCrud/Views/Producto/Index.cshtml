@@ -1,0 +1,54 @@
+@model IEnumerable<mvcMaquinaCrud.Models.Producto>
+
+<h1>Lista de productos</h1>
+
+<div class="row">
+    <div class="col-md-3">
+        <div class="card">
+            <div class="card-body">
+                <form asp-action="Store">
+                    <div class="mt-3 d-flex flex-column">
+                        <label for="">Nombre</label>
+                        <input type="text" class="form-control" name="Nombre">
+                    </div>
+                    <div class="mt-3 d-flex flex-column">
+                        <label for="">Descripcion</label>
+                        <input type="text" class="form-control" name="Descripcion">
+                    </div>
+                    <div class="mt-3 d-flex flex-column">
+                        <label for="">Precio</label>
+                        <input type="text" class="form-control" name="Precio">
+                    </div>
+                    <hr>
+                    <button type="submit" class="btn btn-primary w-100">Guardar informacion</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-9">
+        <table class="table">
+            <thead>
+            <tr>
+                <td>ID</td>
+                <td>Nombre</td>
+                <td>Descripcion</td>
+                <td>Precio</td>
+            </tr>
+            </thead>
+            <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.Id</td>
+                    <td>@item.Nombre</td>
+                    <td>@item.Descripcion</td>
+                    <td>@item.Precio</td>
+                    <td>
+                        <a class="btn btn-primary" asp-action="Details" asp-controller="Producto" asp-route-id="@item.Id">Details</a>
+                    </td>
+                </tr>
+            }
+            </tbody>
+        </table>
+    </div>
+</div>
